@@ -1,4 +1,6 @@
-Welcome to the mallard wiki!
+Welcome to the teal-duck/mallard wiki!
+
+This is a continuation of the sepr-smew/mallard game. 
 
 We have a github page at : http://teal-duck.github.io/teal-duck/
 
